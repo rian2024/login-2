@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="60" rx="8" fill="#1E293B"/>
+  
+  <!-- Main Circle -->
+  <circle cx="30" cy="30" r="18" fill="#3B82F6"/>
+  
+  <!-- Inner Elements -->
+  <circle cx="30" cy="30" r="12" fill="#1E40AF" opacity="0.8"/>
+  <circle cx="30" cy="30" r="6" fill="#60A5FA"/>
+  
+  <!-- Text -->
+  <text x="60" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">KMG</text>
+  <text x="60" y="42" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">Company</text>
+  
+  <!-- Decorative Elements -->
+  <rect x="155" y="15" width="3" height="30" rx="1.5" fill="#3B82F6"/>
+  <rect x="162" y="20" width="3" height="20" rx="1.5" fill="#60A5FA"/>
+  <rect x="169" y="25" width="3" height="10" rx="1.5" fill="#93C5FD"/>
+</svg>

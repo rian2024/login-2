@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--begin::Head-->
+
+<head>
+	<base href="../../../" />
+	<title>Metronic - The World's #1 Selling Bootstrap Admin Template by Keenthemes</title>
+	<meta charset="utf-8" />
+	<meta name="description"
+		content="The most advanced Bootstrap 5 Admin Theme with 40 unique prebuilt layouts on Themeforest trusted by 100,000 beginners and professionals. Multi-demo, Dark Mode, RTL support and complete React, Angular, Vue, Asp.Net Core, Rails, Spring, Blazor, Django, Express.js, Node.js, Flask, Symfony & Laravel versions. Grab your copy now and get life-time updates for free." />
+	<meta name="keywords"
+		content="metronic, bootstrap, bootstrap 5, angular, VueJs, React, Asp.Net Core, Rails, Spring, Blazor, Django, Express.js, Node.js, Flask, Symfony & Laravel starter kits, admin themes, web design, figma, web development, free templates, free admin themes, bootstrap theme, bootstrap template, bootstrap dashboard, bootstrap dak mode, bootstrap button, bootstrap datepicker, bootstrap timepicker, fullcalendar, datatables, flaticon" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title"
+		content="Metronic - Bootstrap Admin Template, HTML, VueJS, React, Angular. Laravel, Asp.Net Core, Ruby on Rails, Spring Boot, Blazor, Django, Express.js, Node.js, Flask Admin Dashboard Theme & Template" />
+	<meta property="og:url" content="https://keenthemes.com/metronic" />
+	<meta property="og:site_name" content="Keenthemes | Metronic" />
+	<link rel="canonical" href="https://preview.keenthemes.com/metronic8" />
+	<link rel="shortcut icon" href="assets/media/logos/favicon.ico" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700" />
+	<link href="assets/plugins/global/plugins.bundle.css" rel="stylesheet" type="text/css" />
+	<link href="assets/css/style.bundle.css" rel="stylesheet" type="text/css" />
+	<style>
+		@keyframes slideDown {
+			from {
+				opacity: 0;
+				transform: translateY(-30px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		@keyframes slideUp {
+			from {
+				opacity: 0;
+				transform: translateY(30px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		.form-control:focus {
+			outline: none !important;
+			box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1), 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+		}
+
+		.form-check-input:checked {
+			background-color: #3b82f6 !important;
+			border-color: #3b82f6 !important;
+		}
+
+		/* Mobile Responsiveness - Melhorada */
+
+		/* Extra Small devices (phones, menos de 576px) */
+		@media (max-width: 575.98px) {
+			.mobile-login-container {
+				min-height: 100vh !important;
+				height: auto !important;
+				padding: 15px 10px !important;
+				overflow-y: auto !important;
+			}
+
+			.mobile-form-card {
+				padding: 18px !important;
+				border-radius: 12px !important;
+				margin-bottom: 15px;
+				max-width: 100% !important;
+			}
+
+			.mobile-logo {
+				width: 40px !important;
+				height: 40px !important;
+			}
+
+			.mobile-logo img {
+				height: 20px !important;
+			}
+
+			.mobile-title {
+				font-size: 1.3rem !important;
+				margin-bottom: 3px !important;
+				line-height: 1.1 !important;
+			}
+
+			.mobile-subtitle {
+				font-size: 0.8rem !important;
+				margin-bottom: 2px !important;
+			}
+
+			.mobile-input {
+				padding: 10px 14px 10px 38px !important;
+				font-size: 0.85rem !important;
+				border-radius: 10px !important;
+			}
+
+			.mobile-button {
+				padding: 12px 16px !important;
+				font-size: 0.9rem !important;
+				border-radius: 10px !important;
+			}
+
+			.mobile-visual-panel {
+				min-height: 120px !important;
+				height: auto !important;
+				padding: 15px 10px !important;
+			}
+
+			.mobile-brand-subtitle {
+				font-size: 0.8rem !important;
+				margin-bottom: 8px !important;
+				line-height: 1.2 !important;
+			}
+
+			.form-label {
+				font-size: 0.8rem !important;
+				margin-bottom: 4px !important;
+			}
+
+			.form-check-label {
+				font-size: 0.8rem !important;
+			}
+		}
+
+		/* Small devices (landscape phones, 576px and up) */
+		@media (min-width: 576px) and (max-width: 767.98px) {
+			.mobile-login-container {
+				padding: 20px 15px !important;
+			}
+
+			.mobile-form-card {
+				padding: 22px !important;
+				border-radius: 14px !important;
+			}
+
+			.mobile-logo {
+				width: 50px !important;
+				height: 50px !important;
+			}
+
+			.mobile-logo img {
+				height: 26px !important;
+			}
+
+			.mobile-title {
+				font-size: 1.4rem !important;
+			}
+
+			.mobile-input {
+				padding: 11px 15px 11px 42px !important;
+				font-size: 0.9rem !important;
+			}
+
+			.mobile-visual-panel {
+				min-height: 140px !important;
+				padding: 18px 12px !important;
+			}
+		}
+
+		/* Medium devices (tablets, 768px and up) */
+		@media (min-width: 768px) and (max-width: 991.98px) {
+			.mobile-login-container {
+				min-height: 100vh !important;
+				height: auto !important;
+				padding: 25px 20px !important;
+			}
+
+			.mobile-form-card {
+				padding: 25px !important;
+				border-radius: 18px !important;
+				margin-bottom: 20px;
+			}
+
+			.mobile-logo {
+				width: 55px !important;
+				height: 55px !important;
+			}
+
+			.mobile-logo img {
+				height: 28px !important;
+			}
+
+			.mobile-title {
+				font-size: 1.6rem !important;
+				margin-bottom: 5px !important;
+			}
+
+			.mobile-subtitle {
+				font-size: 0.9rem !important;
+			}
+
+			.mobile-input {
+				padding: 13px 17px 13px 44px !important;
+				font-size: 0.95rem !important;
+			}
+
+			.mobile-button {
+				padding: 15px 19px !important;
+				font-size: 1rem !important;
+			}
+
+			.mobile-visual-panel {
+				min-height: 180px !important;
+				height: auto !important;
+				padding: 25px 18px !important;
+			}
+
+			.mobile-brand-subtitle {
+				font-size: 1rem !important;
+				margin-bottom: 15px !important;
+				line-height: 1.3 !important;
+			}
+		}
+
+		/* Layout fixes for all mobile devices */
+		@media (max-width: 991.98px) {
+			.main-container {
+				flex-direction: column !important;
+			}
+
+			.login-side {
+				order: 1 !important;
+				width: 100% !important;
+			}
+
+			.visual-side {
+				order: 2 !important;
+				width: 100% !important;
+			}
+
+			/* Otimizações de animação para mobile */
+			.slideDown,
+			.slideUp {
+				animation-duration: 0.6s !important;
+			}
+
+			/* Melhor aproveitamento do espaço */
+			.mb-6 {
+				margin-bottom: 1rem !important;
+			}
+
+			.mb-4 {
+				margin-bottom: 0.75rem !important;
+			}
+
+			.mb-3 {
+				margin-bottom: 0.5rem !important;
+			}
+
+			/* Ajustes nos elementos */
+			.form-check {
+				padding: 8px 12px !important;
+			}
+
+			.gap-3 {
+				gap: 0.75rem !important;
+			}
+
+			.gap-6 {
+				gap: 0.5rem !important;
+			}
+		}
+	</style>
+	<script>if (window.top != window.self) { window.top.location.replace(window.self.location.href); }</script>
+</head>
+<!--end::Head-->
+
+<body id="kt_body" class="auth-bg">
+	<script>var defaultThemeMode = "light"; var themeMode; if (document.documentElement) { if (document.documentElement.hasAttribute("data-bs-theme-mode")) { themeMode = document.documentElement.getAttribute("data-bs-theme-mode"); } else { if (localStorage.getItem("data-bs-theme") !== null) { themeMode = localStorage.getItem("data-bs-theme"); } else { themeMode = defaultThemeMode; } } if (themeMode === "system") { themeMode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; } document.documentElement.setAttribute("data-bs-theme", themeMode); }</script>
+
+	<div class="d-flex flex-column flex-root">
+		<!--begin::Authentication - Sign-in -->
+		<div class="d-flex flex-lg-row flex-column-fluid main-container" style="min-height: 100vh;">
+			<!--begin::Body - Left Side (Login)-->
+			<div class="d-flex flex-column flex-lg-row-fluid w-lg-50 order-1 order-lg-1 mobile-login-container login-side"
+				style="background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); position: relative; min-height: 100vh; overflow-y: auto;">
+				<div
+					style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.03) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.03) 0%, transparent 50%); opacity: 0.7;">
+				</div>
+
+				<div class="d-flex flex-center flex-column position-relative h-100"
+					style="z-index: 2; padding: 15px; min-height: inherit;">
+					<div class="w-100" style="max-width: 480px;">
+						<div class="mobile-form-card"
+							style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px); border-radius: 24px; padding: 25px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.2); border: 1px solid rgba(255, 255, 255, 0.18); position: relative; overflow: hidden;">
+							<form class="form w-100" novalidate="novalidate" id="kt_sign_in_form"
+								data-kt-redirect-url="../../demo11/dist/index.html" action="#"
+								style="position: relative; z-index: 1;">
+								<div class="text-center mb-6">
+									<div class="mb-4" style="animation: slideDown 1s ease-out;">
+										<div class="mobile-logo"
+											style="background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); width: 65px; height: 65px; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3); position: relative;">
+											<img alt="Logo KMG" src="assets/media/logos/LOGO_KMG_BRANCA-SEM-FUNDO.png"
+												style="height: 32px; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));" />
+										</div>
+									</div>
+									<h1 class="mobile-title"
+										style="background: linear-gradient(135deg, #1e293b 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-size: 2rem; font-weight: 800; margin-bottom: 6px; letter-spacing: -0.02em; animation: slideUp 1s ease-out 0.2s both;">
+										Acesso ao Sistema</h1>
+									<div class="mobile-subtitle"
+										style="color: #64748b; font-weight: 500; font-size: 0.95rem; margin-bottom: 4px; animation: slideUp 1s ease-out 0.4s both;">
+										Faça login em sua conta</div>
+									<div
+										style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 12px; animation: slideUp 1s ease-out 0.6s both;">
+										<div
+											style="width: 30px; height: 2px; background: linear-gradient(90deg, transparent, #3b82f6, transparent); border-radius: 1px;">
+										</div>
+										<span
+											style="color: #3b82f6; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">KMG</span>
+										<div
+											style="width: 30px; height: 2px; background: linear-gradient(90deg, transparent, #3b82f6, transparent); border-radius: 1px;">
+										</div>
+									</div>
+								</div>
+
+								<!-- E-mail field -->
+								<div class="fv-row mb-4" style="animation: slideUp 1s ease-out 0.8s both;">
+									<label class="form-label fw-bold"
+										style="color: #374151; font-size: 0.9rem; margin-bottom: 6px;">E-mail</label>
+									<div class="position-relative">
+										<div
+											style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); background: linear-gradient(135deg, #3b82f6, #8b5cf6); width: 18px; height: 18px; border-radius: 5px; display: flex; align-items: center; justify-content: center; z-index: 2;">
+											<i class="ki-duotone ki-sms fs-6 text-white"><span
+													class="path1"></span><span class="path2"></span></i>
+										</div>
+										<input type="email" placeholder="Digite seu e-mail" name="email"
+											autocomplete="off" class="form-control form-control-lg mobile-input"
+											style="border: 2px solid #e5e7eb; border-radius: 14px; background: #ffffff; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 14px 18px 14px 45px; font-size: 0.95rem; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);" />
+									</div>
+								</div>
+
+								<!-- Password field -->
+								<div class="fv-row mb-4" style="animation: slideUp 1s ease-out 1s both;">
+									<label class="form-label fw-bold"
+										style="color: #374151; font-size: 0.9rem; margin-bottom: 6px;">Senha</label>
+									<div class="position-relative">
+										<div
+											style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); background: linear-gradient(135deg, #3b82f6, #8b5cf6); width: 18px; height: 18px; border-radius: 5px; display: flex; align-items: center; justify-content: center; z-index: 2;">
+											<i class="ki-duotone ki-lock fs-6 text-white"><span
+													class="path1"></span><span class="path2"></span></i>
+										</div>
+										<input type="password" placeholder="Digite sua senha" name="password"
+											autocomplete="off" class="form-control form-control-lg mobile-input"
+											style="border: 2px solid #e5e7eb; border-radius: 14px; background: #ffffff; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); padding: 14px 18px 14px 45px; font-size: 0.95rem; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);" />
+									</div>
+								</div>
+
+								<!-- Remember me -->
+								<div class="fv-row mb-3" style="animation: slideUp 1s ease-out 1.2s both;">
+									<label
+										class="form-check form-check-custom form-check-solid d-flex align-items-center"
+										style="cursor: pointer; padding: 10px 14px; border-radius: 10px; transition: all 0.3s ease; background: rgba(248, 250, 252, 0.8);">
+										<input class="form-check-input me-3" type="checkbox" name="remember" value="1"
+											style="border: 2px solid #e5e7eb; border-radius: 5px; width: 18px; height: 18px;" />
+										<span class="form-check-label fw-semibold"
+											style="color: #374151; font-size: 0.9rem;">Manter-me conectado</span>
+									</label>
+								</div>
+
+								<!-- Forgot password -->
+								<div class="d-flex flex-stack flex-wrap gap-3 fs-base fw-semibold mb-6"
+									style="animation: slideUp 1s ease-out 1.4s both;">
+									<div></div>
+									<a href="../../demo11/dist/authentication/layouts/corporate/reset-password.html"
+										class="text-decoration-none d-flex align-items-center gap-2"
+										style="color: #3b82f6; font-weight: 600; transition: all 0.3s ease; padding: 6px 12px; border-radius: 8px; background: rgba(59, 130, 246, 0.05); font-size: 0.9rem;">
+										<i class="ki-duotone ki-key fs-6"><span class="path1"></span><span
+												class="path2"></span></i>
+										Esqueceu a senha?
+									</a>
+								</div>
+
+								<!-- Submit button -->
+								<div class="d-grid mb-6" style="animation: slideUp 1s ease-out 1.6s both;">
+									<button type="submit" id="kt_sign_in_submit"
+										class="btn btn-lg position-relative overflow-hidden mobile-button"
+										style="background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #1d4ed8 100%); border: none; border-radius: 14px; padding: 16px 20px; font-weight: 700; font-size: 1rem; color: white; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 32px rgba(59, 130, 246, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);">
+										<span
+											class="indicator-label d-flex align-items-center justify-content-center gap-3"
+											style="position: relative; z-index: 1;">
+											<div
+												style="background: rgba(255, 255, 255, 0.2); width: 22px; height: 22px; border-radius: 5px; display: flex; align-items: center; justify-content: center;">
+												<i class="ki-duotone ki-entrance-right fs-6"><span
+														class="path1"></span><span class="path2"></span></i>
+											</div>
+											<span style="font-weight: 700; letter-spacing: 0.5px;">Entrar no
+												Sistema</span>
+										</span>
+										<span class="indicator-progress">Entrando... <span
+												class="spinner-border spinner-border-sm align-middle ms-2"></span></span>
+									</button>
+								</div>
+
+								<!-- Sign up link -->
+								<div class="text-center">
+									<span class="text-gray-600 fw-semibold" style="font-size: 0.9rem;">Não tem uma
+										conta? </span>
+									<a href="../../demo11/dist/authentication/layouts/corporate/sign-up.html"
+										class="text-decoration-none fw-bold"
+										style="color: #3b82f6; transition: color 0.3s ease; font-size: 0.9rem;">Criar
+										conta</a>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!--end::Body - Left Side (Login)-->
+
+			<!--begin::Aside - Right Side (Visual Panel)-->
+			<div class="d-flex flex-lg-row-fluid w-lg-50 bgi-size-cover bgi-position-center order-2 order-lg-2 mobile-visual-panel visual-side"
+				style="background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%); position: relative; min-height: 200px; overflow: hidden;">
+				<div
+					style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: radial-gradient(circle at 25% 25%, rgba(59, 130, 246, 0.1) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(139, 92, 246, 0.1) 0%, transparent 50%); opacity: 0.8;">
+				</div>
+
+				<div class="d-flex flex-column flex-center py-4 py-lg-15 px-4 px-md-15 w-100 position-relative h-100"
+					style="z-index: 2; min-height: inherit;">
+					<a href="../../demo11/dist/index.html" class="mb-4 mb-lg-12">
+						<img alt="Logo KMG" src="assets/media/logos/LOGO_KMG_BRANCA-SEM-FUNDO.png"
+							class="h-40px h-lg-75px" style="filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));" />
+					</a>
+
+					<img class="d-none d-lg-block mx-auto w-275px w-md-50 w-xl-500px mb-6 mb-lg-20"
+						src="assets/media/misc/auth-screens.png" alt="Modelos de PowerPoint Profissionais" />
+
+					<h3 class="d-block d-lg-block text-white fs-6 fs-lg-2x fw-semibold text-center mb-4 mb-lg-8 mobile-brand-subtitle"
+						style="text-shadow: 0 2px 4px rgba(0,0,0,0.2); opacity: 0.9;">Modelos KMG</h3>
+
+					<div class="d-none d-lg-flex flex-column gap-4 mb-8">
+						<div class="d-flex align-items-center">
+							<div class="symbol symbol-40px me-4"
+								style="background: rgba(59, 130, 246, 0.2); border-radius: 12px;">
+								<i class="ki-duotone ki-design fs-2 text-white"><span class="path1"></span><span
+										class="path2"></span></i>
+							</div>
+							<span class="text-white fs-5 fw-semibold">Designs Profissionais</span>
+						</div>
+						<div class="d-flex align-items-center">
+							<div class="symbol symbol-40px me-4"
+								style="background: rgba(139, 92, 246, 0.2); border-radius: 12px;">
+								<i class="ki-duotone ki-chart-line fs-2 text-white"><span class="path1"></span><span
+										class="path2"></span></i>
+							</div>
+							<span class="text-white fs-5 fw-semibold">Modelos Personalizáveis</span>
+						</div>
+						<div class="d-flex align-items-center">
+							<div class="symbol symbol-40px me-4"
+								style="background: rgba(34, 197, 94, 0.2); border-radius: 12px;">
+								<i class="ki-duotone ki-crown fs-2 text-white"><span class="path1"></span><span
+										class="path2"></span></i>
+							</div>
+							<span class="text-white fs-5 fw-semibold">Qualidade Premium</span>
+						</div>
+					</div>
+
+
+				</div>
+			</div>
+			<!--end::Aside - Right Side (Visual Panel)-->
+		</div>
+		<!--end::Authentication - Sign-in-->
+	</div>
+
+	<script>var hostUrl = "assets/";</script>
+	<script src="assets/plugins/global/plugins.bundle.js"></script>
+	<script src="assets/js/scripts.bundle.js"></script>
+	<script src="assets/js/custom/authentication/sign-in/general.js"></script>
+</body>
+
+</html>
